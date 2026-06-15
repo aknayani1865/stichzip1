@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nayani Brothers | Elevating Brilliance Since 1990</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Hanken+Grotesk:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#e9c176",
+                    "on-tertiary": "#233143",
+                    "tertiary": "#b9c8de",
+                    "on-primary-fixed-variant": "#474265",
+                    "secondary-container": "#604403",
+                    "surface-container-high": "#2b292c",
+                    "inverse-primary": "#5f5a7e",
+                    "outline-variant": "#48464d",
+                    "diamond-white": "#FFFFFF",
+                    "on-secondary-container": "#dab36a",
+                    "inverse-surface": "#e5e1e5",
+                    "on-background": "#e5e1e5",
+                    "primary-container": "#070322",
+                    "on-error-container": "#ffdad6",
+                    "on-primary-container": "#797499",
+                    "surface-container": "#201f22",
+                    "outline": "#928f98",
+                    "surface-tint": "#c8c1eb",
+                    "error-container": "#93000a",
+                    "surface-container-highest": "#353437",
+                    "on-secondary-fixed": "#261900",
+                    "primary-fixed": "#e5deff",
+                    "surface-bright": "#3a393b",
+                    "error": "#ffb4ab",
+                    "on-tertiary-fixed-variant": "#39485a",
+                    "on-primary-fixed": "#1b1737",
+                    "on-secondary": "#412d00",
+                    "on-primary": "#312c4d",
+                    "tertiary-container": "#000815",
+                    "accent-gold": "#D4AF37",
+                    "surface-container-lowest": "#0e0e10",
+                    "tertiary-fixed": "#d4e4fa",
+                    "primary-fixed-dim": "#c8c1eb",
+                    "midnight-surface": "#0D092D",
+                    "background": "#070322",
+                    "inverse-on-surface": "#313033",
+                    "on-secondary-fixed-variant": "#5d4201",
+                    "surface-dim": "#141315",
+                    "surface": "#141315",
+                    "on-surface-variant": "#c9c5ce",
+                    "on-tertiary-container": "#6b7a8d",
+                    "platinum": "#E5E4E2",
+                    "secondary": "#e9c176",
+                    "secondary-fixed": "#ffdea5",
+                    "tertiary-fixed-dim": "#b9c8de",
+                    "on-surface": "#e5e1e5",
+                    "surface-variant": "#353437",
+                    "primary": "#c8c1eb",
+                    "surface-container-low": "#1c1b1e",
+                    "on-tertiary-fixed": "#0d1c2d",
+                    "on-error": "#690005"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-padding": "120px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "gutter": "24px",
+                    "container-max-width": "1280px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Hanken Grotesk"],
+                    "label-caps": ["Hanken Grotesk"],
+                    "headline-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "600"}],
+                    "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg-mobile": ["44px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(13, 9, 45, 0.4);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease, border-color 0.4s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(212, 175, 55, 0.4);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(71, 66, 101, 0.15) 0%, rgba(7, 3, 34, 1) 100%);
+        }
+        
+        /* Shimmer Effect on CTA */
+        @keyframes shimmer {
+            0% { transform: translateX(-100%) skewX(-15deg); }
+            100% { transform: translateX(200%) skewX(-15deg); }
+        }
+        .shimmer-effect {
+            position: relative;
+            overflow: hidden;
+        }
+        .shimmer-effect::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transform: translateX(-100%) skewX(-15deg);
+            transition: none;
+        }
+        .shimmer-effect:hover::after {
+            animation: shimmer 1s infinite;
+        }
+
+        /* Diamond Glint Animation */
+        @keyframes glint {
+            0% { opacity: 0; transform: scale(0.5) rotate(0deg); }
+            50% { opacity: 0.8; transform: scale(1.2) rotate(180deg); }
+            100% { opacity: 0; transform: scale(0.5) rotate(360deg); }
+        }
+        .diamond-glint-wrapper {
+            position: relative;
+        }
+        .diamond-glint {
+            position: absolute;
+            pointer-events: none;
+            background: radial-gradient(circle, #fff 0%, transparent 70%);
+            width: 150px;
+            height: 150px;
+            mix-blend-mode: overlay;
+            filter: blur(10px);
+            opacity: 0;
+            animation: glint 8s infinite ease-in-out;
+        }
+        .glint-1 { top: 20%; left: 30%; animation-delay: 0s; }
+        .glint-2 { top: 60%; left: 70%; animation-delay: 4s; }
+
+        /* Entrance Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: transform, opacity;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        @media (prefers-reduced-motion: reduce) {
+            .reveal {
+                transition: opacity 0.8s ease;
+                transform: none;
+            }
+            .reveal.active {
+                transform: none;
+            }
+            .shimmer-effect:hover::after, .diamond-glint {
+                animation: none;
+            }
+            .glass-card:hover {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-accent-gold selection:text-midnight-surface overflow-x-hidden">
+<!-- Top Navigation -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-xl border-b border-platinum/10 shadow-sm transition-all duration-300" id="main-header">
+<div class="flex justify-between items-center max-w-container-max-width mx-auto px-margin-desktop h-20">
+<a class="flex items-center transition-transform hover:scale-105 duration-300" href="/">
+<img alt="Nayani Brothers Logo" class="h-10 w-auto" src="https://lh3.googleusercontent.com/aida/AP1WRLsxYSUSWPuu4XXmaeWqk4s3F4yswJfxiN3O0nVQ3xrUSxvpAqoa6aBKWHgN1F8MZqNoCc0JV4-fyLchbjhIWuBTSIt9zZmxrfQLMMzcQJDmbGjJdYT3eBQ5R-rXJK3Ga6AvTJzTvM6ZsQ9qK6HA4B_HzIwaTAPfN7WpO4t_tPHc_iyMKCXxeFIEyMAQicxj3wD3ACcdsOaYF5hSKkhy9AswBcPAZ9q5ZisLnDhBK7d4TNMLIfVUmiPsy8dP"/>
+</a>
+<nav class="hidden md:flex items-center space-x-10">
+<a class="font-label-caps text-label-caps text-accent-gold border-b border-accent-gold pb-1 transition-all" href="#">Home</a>
+<a class="font-label-caps text-label-caps text-platinum/70 hover:text-platinum transition-colors relative group" href="#">
+    Inventory
+    <span class="absolute bottom-0 left-0 w-0 h-px bg-accent-gold transition-all group-hover:w-full"></span>
+</a>
+<a class="font-label-caps text-label-caps text-platinum/70 hover:text-platinum transition-colors relative group" href="#">
+    Craftsmanship
+    <span class="absolute bottom-0 left-0 w-0 h-px bg-accent-gold transition-all group-hover:w-full"></span>
+</a>
+<a class="font-label-caps text-label-caps text-platinum/70 hover:text-platinum transition-colors relative group" href="#">
+    Our Story
+    <span class="absolute bottom-0 left-0 w-0 h-px bg-accent-gold transition-all group-hover:w-full"></span>
+</a>
+<a class="font-label-caps text-label-caps text-platinum/70 hover:text-platinum transition-colors relative group" href="#">
+    Blog
+    <span class="absolute bottom-0 left-0 w-0 h-px bg-accent-gold transition-all group-hover:w-full"></span>
+</a>
+</nav>
+<div class="flex items-center space-x-6">
+<button class="material-symbols-outlined text-platinum/70 hover:text-platinum transition-all hover:scale-110 duration-200" data-icon="person">person</button>
+<button class="material-symbols-outlined text-platinum/70 hover:text-platinum transition-all hover:scale-110 duration-200" data-icon="shopping_bag">shopping_bag</button>
+<a class="hidden md:block bg-accent-gold text-midnight-surface px-6 py-2.5 font-label-caps text-label-caps hover:bg-secondary-fixed-dim transition-all active:scale-95 shimmer-effect" href="#contact">Inquiry</a>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 overflow-hidden hero-gradient">
+<div class="absolute inset-0 z-0 diamond-glint-wrapper">
+<div class="absolute inset-0 bg-black/40"></div>
+<img class="w-full h-full object-cover" data-alt="A single, perfectly cut diamond rotating slowly on a dark navy velvet fabric. The lighting is dramatic and pinpointed, creating sharp refractive glints and a spectrum of rainbow colors inside the gem. The aesthetic is ultra-luxurious, dark, and sophisticated, emphasizing precision and technological excellence in gemology." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnb63NMryDe-Cij2U_XZNYtG1brSmbEthWMEr-YOvMCIn3Spbk1uK-KSZcIczvwmdIPuXu0zwB234LCOgoHwlXgDpOMEtYmUGWyXp2v_AbfsQBvIFci8yXPEwHLsAMg00FynznYLWB3uCSC7CK_3QiDmVGszvLZRdw7NDJc2UXWxftuH7vcnqJUw_NF8E8TaEhBPaYssmH0LgZO5XGiuCblp5AzUX4VyI-NuhSbe1GN41D8kO_OUCrVluGVDPnnnPX67WI0HpnQtKq"/>
+<div class="diamond-glint glint-1"></div>
+<div class="diamond-glint glint-2"></div>
+</div>
+<div class="relative z-10 max-w-container-max-width mx-auto px-margin-desktop">
+<div class="max-w-3xl">
+<span class="font-label-caps text-label-caps text-accent-gold mb-6 block tracking-[0.3em] reveal">ESTABLISHED 1990</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-diamond-white mb-8 leading-tight reveal">
+                        Elevating <span class="italic font-normal text-platinum/90">Brilliance</span> with Every Cut
+                    </h1>
+<p class="font-body-lg text-body-lg text-platinum/70 mb-10 max-w-xl leading-relaxed reveal">
+                        Discover premium certified and non-certified diamonds from Nayani Brothers – trusted for over three decades of unparalleled craftsmanship and global excellence.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-6 reveal">
+<a class="bg-platinum text-midnight-surface px-10 py-4 font-label-caps text-label-caps flex items-center justify-center hover:bg-white transition-all group shimmer-effect" href="#inventory">
+                            Explore Inventory
+                            <span class="material-symbols-outlined ml-2 group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="border border-platinum/30 text-platinum px-10 py-4 font-label-caps text-label-caps flex items-center justify-center hover:bg-platinum/10 hover:border-platinum transition-all backdrop-blur-sm" href="#contact">
+                            Get in Touch
+                        </a>
+</div>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 text-platinum/40 animate-bounce">
+<span class="font-label-caps text-[10px] tracking-[0.2em]">SCROLL</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-platinum/40 to-transparent"></div>
+</div>
+</section>
+<!-- Why Choose Section (Bento Grid) -->
+<section class="py-section-padding bg-midnight-surface" id="inventory">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="text-center mb-20 reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-diamond-white mb-6">Why Choose Nayani Brothers</h2>
+<p class="font-body-md text-body-md text-platinum/60 max-w-2xl mx-auto">
+                        With over three decades of excellence, we offer unmatched quality, transparency, and service in every facet of our operations.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Feature Card 1 -->
+<div class="glass-card p-10 group reveal">
+<div class="w-12 h-12 mb-8 flex items-center justify-center text-accent-gold border border-accent-gold/30 group-hover:bg-accent-gold group-hover:text-midnight-surface transition-all duration-500">
+<span class="material-symbols-outlined" data-icon="verified">verified</span>
+</div>
+<h3 class="font-headline-md text-platinum mb-4 group-hover:text-accent-gold transition-colors duration-300">Certified Diamonds</h3>
+<p class="font-body-md text-platinum/60">GIA-certified and non-certified selections tailored to specific needs and budgets since 1990.</p>
+</div>
+<!-- Feature Card 2 -->
+<div class="glass-card p-10 md:row-span-2 flex flex-col justify-between group reveal">
+<div>
+<div class="w-12 h-12 mb-8 flex items-center justify-center text-accent-gold border border-accent-gold/30 group-hover:bg-accent-gold group-hover:text-midnight-surface transition-all duration-500">
+<span class="material-symbols-outlined" data-icon="diamond">diamond</span>
+</div>
+<h3 class="font-headline-md text-platinum mb-4 group-hover:text-accent-gold transition-colors duration-300">Exceptional Cut</h3>
+<p class="font-body-md text-platinum/60">Expertly cut and polished for maximum fire, brilliance, and top-tier visual appeal in every stone.</p>
+</div>
+<div class="mt-12 overflow-hidden">
+<img class="w-full grayscale opacity-40 group-hover:grayscale-0 group-hover:opacity-80 group-hover:scale-110 transition-all duration-1000" data-alt="A macro close-up of a diamond's pavilion facets showing perfect symmetry and hearts and arrows patterns. The lighting is cool-toned, revealing the clinical precision of the cut. The background is a deep midnight blue with subtle bokeh effects representing the luxurious atmosphere of a high-end jewelry workshop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEtmlZV_Sfrxc6PK97cLAwoP5SBGMJJ8GnMHtrWFBJ2AOakShH4bOfVBD9grqk5pNY3KONzTgiSKM4lVEZf8DZ3FGouCC2yonxK5X_RSA7S06Fshk5lpbQxTBWHZk1-eEUpm0Sj9rHnAKJl4xSt3NTsWM-AYZLdYkaUaFUWqHpbyJG2TvqDMxJ9Fwvzsp1K0BP_qsEtSQx8LwQorFcYIwKoy_fEWLopAO8B-t5OZnd-BbdRyZIRpvQ-oBqGatgnJhBJ0eOvaavZXVF"/>
+</div>
+</div>
+<!-- Feature Card 3 -->
+<div class="glass-card p-10 group reveal">
+<div class="w-12 h-12 mb-8 flex items-center justify-center text-accent-gold border border-accent-gold/30 group-hover:bg-accent-gold group-hover:text-midnight-surface transition-all duration-500">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+</div>
+<h3 class="font-headline-md text-platinum mb-4 group-hover:text-accent-gold transition-colors duration-300">Global Reach</h3>
+<p class="font-body-md text-platinum/60">International logistics delivering diamonds globally with secure and timely specialized transport.</p>
+</div>
+<!-- Feature Card 4 -->
+<div class="glass-card p-10 group reveal">
+<div class="w-12 h-12 mb-8 flex items-center justify-center text-accent-gold border border-accent-gold/30 group-hover:bg-accent-gold group-hover:text-midnight-surface transition-all duration-500">
+<span class="material-symbols-outlined" data-icon="eco">eco</span>
+</div>
+<h3 class="font-headline-md text-platinum mb-4 group-hover:text-accent-gold transition-colors duration-300">Ethically Sourced</h3>
+<p class="font-body-md text-platinum/60">100% conflict-free origins, supporting responsible practices and sustainable diamond mining communities.</p>
+</div>
+<!-- Feature Card 5 -->
+<div class="glass-card p-10 group reveal">
+<div class="w-12 h-12 mb-8 flex items-center justify-center text-accent-gold border border-accent-gold/30 group-hover:bg-accent-gold group-hover:text-midnight-surface transition-all duration-500">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</div>
+<h3 class="font-headline-md text-platinum mb-4 group-hover:text-accent-gold transition-colors duration-300">Legacy Since 1990</h3>
+<p class="font-body-md text-platinum/60">Over 30 years of trust, consistency, and building strong global relationships in the industry.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Craftsmanship Story Section -->
+<section class="py-section-padding bg-background relative overflow-hidden">
+<div class="max-w-container-max-width mx-auto px-margin-desktop grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="order-2 lg:order-1 reveal">
+<span class="font-label-caps text-label-caps text-accent-gold mb-6 block">OUR CORE VALUES</span>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-diamond-white mb-8">Ethical Craftsmanship &amp; Excellence</h2>
+<p class="font-body-lg text-platinum/70 mb-8 leading-relaxed">
+                        Based in Mumbai and Surat, we are a manufacturer of ethically sourced natural diamonds, setting benchmarks in precision, variety, and technological integration.
+                    </p>
+<div class="space-y-6">
+<div class="flex items-start gap-4 group transition-all duration-300 hover:translate-x-2">
+<div class="text-accent-gold mt-1"><span class="material-symbols-outlined" data-icon="check_circle">check_circle</span></div>
+<div>
+<h4 class="font-label-caps text-platinum text-label-caps mb-1 group-hover:text-accent-gold transition-colors">THE FIVE TS</h4>
+<p class="font-body-md text-platinum/50 text-sm">Trust, Transparency, Teamwork, Tenacity, and Truthfulness guiding every step.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 group transition-all duration-300 hover:translate-x-2">
+<div class="text-accent-gold mt-1"><span class="material-symbols-outlined" data-icon="precision_manufacturing">precision_manufacturing</span></div>
+<div>
+<h4 class="font-label-caps text-platinum text-label-caps mb-1 group-hover:text-accent-gold transition-colors">TECH INTEGRATION</h4>
+<p class="font-body-md text-platinum/50 text-sm">Advanced hi-tech systems for rounds and fancy shapes across all sizes and clarity grades.</p>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<blockquote class="border-l-2 border-accent-gold pl-8 py-2">
+<p class="font-headline-md text-platinum italic opacity-80">"Delivering trust through precision, quality, and integrity."</p>
+</blockquote>
+</div>
+</div>
+<div class="order-1 lg:order-2 relative reveal">
+<div class="aspect-[4/5] overflow-hidden border border-platinum/10 p-4 transition-all duration-500 hover:border-accent-gold/40">
+<img class="w-full h-full object-cover transition-transform duration-1000 hover:scale-105" data-alt="A master craftsman inspecting a raw diamond crystal under a professional loupe in a high-tech laboratory setting. The background features advanced diamond cutting machinery with subtle digital interfaces glowing in a soft blue. The lighting is dramatic, emphasizing the human element combined with technological precision in a dark, luxury-oriented aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjb_lZX8npVkGz2H58yMqsko9LmfauSJhURTM1f5Wci-QXWh_gCWZ6vV2neftL96KOgcxDzBn0iKSLfzxHHzAPSeBJtmwYWs591gouVASg1g5bWa1K9l_09HzIjx-j7N6rpD2U8YPw-XOvuYn2KuO8clrMnuwNDyMrheX7gV6y3mqbAga5KiKeOuXPecFKKhsf1LKGh2ZgJD2GQir3lNVS6vpOdfohM5GaLZc-pFOuZmMphy0CM5wcW1zUEjzxfayzBmB4_fD87RpD"/>
+</div>
+<div class="absolute -bottom-10 -left-10 bg-midnight-surface p-12 hidden md:block border border-platinum/5 shadow-2xl transition-transform hover:-translate-y-2">
+<span class="font-display-lg text-accent-gold text-4xl block mb-2">34+</span>
+<span class="font-label-caps text-platinum/60 text-xs">YEARS OF EXPERTISE</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Products Grid -->
+<section class="py-section-padding bg-midnight-surface">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 reveal">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-diamond-white mb-4">Products We Offer</h2>
+<p class="font-body-md text-platinum/60">Luxury, Beauty, Style, and Sparkle in Every Diamond</p>
+</div>
+<div class="mt-8 md:mt-0">
+<a class="font-label-caps text-label-caps text-accent-gold flex items-center group transition-all" href="#">
+                            VIEW FULL INVENTORY
+                            <span class="material-symbols-outlined ml-2 group-hover:translate-x-2 transition-transform" data-icon="trending_flat">trending_flat</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Product 1 -->
+<div class="bg-primary-container group relative overflow-hidden reveal glass-card border-none">
+<div class="aspect-square overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000 opacity-60" data-alt="A tray of assorted small brilliant-cut diamonds, beautifully organized on a dark blue velvet presentation tray. The lighting creates a mesmerizing sparkle across the entire assortment. The aesthetic is clean, professional, and reflects the premium nature of Nayani Brothers' diamond parcels." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtBCctju3uA_tGQbezwJfxuSBAWObRI_xPqUGYGmMgw5Wyx9Ds_e45NB41xWPgY6MUFJPFIAj7sSdoJEMtEExrgj_MndMxAbtCOYuN5JBEBIm_50QuBkRu6fwQdxrGsoHXTkDRD1NESQ6u-8GA1yGVfChd4WIllqPIS-9WDm5-x2pEigE_IVAtMD2mb3cqSm42uxzmOI5QAss8z6XAHBO7sShX6kq7SWw5RpMFSb96cuMD60jqu2Wq6TDN_xHKsgqC0ox6dZBweNou"/>
+</div>
+<div class="p-8 absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-midnight-surface via-midnight-surface/60 to-transparent transition-all duration-500 group-hover:via-midnight-surface/80">
+<h3 class="font-headline-md text-platinum mb-2 transition-colors duration-300 group-hover:text-accent-gold">Non-Certified</h3>
+<p class="font-body-md text-platinum/50 text-sm mb-6 line-clamp-2">0.005 to 1.00 carats in round and fancy shapes. 85-90% Round Brilliant.</p>
+<a class="text-accent-gold font-label-caps text-label-caps flex items-center hover:gap-3 transition-all" href="#">
+                                VIEW DETAILS <span class="material-symbols-outlined ml-1 text-sm group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" data-icon="north_east">north_east</span>
+</a>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="bg-primary-container group relative overflow-hidden reveal glass-card border-none">
+<div class="aspect-square overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000 opacity-60" data-alt="A single high-quality 2-carat solitaire diamond held between professional gemology tweezers against a deep charcoal background. The diamond shows incredible internal fire and rainbow light dispersion. The visual style is minimal, high-tech, and luxurious, focusing on the perfection of a certified gemstone." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAxavLrpT8rJWCOqflAO3YliMCnu-UFjpM-ikzh6vX0bLuKhJzyrNWF1aGzZA-lem3A0OJvkALh69eAWHE7nEQw9w3QOHJW2oJ3kqpe-1B2VQ8O4pdWMAcIMTSFJKTE84E1Kblbc42jzyeKiEDZn7d4xli2TLOjZ5Q3hPbm5e_5FAH4mB5DMZIKHfFJzOlI3YPpvRYuyNJ5n3T8e539KETiuGTYCJDosh0TtPSrrAyQgLcpYwBffMibzABVgablp8XRxhErceEaKiF"/>
+</div>
+<div class="p-8 absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-midnight-surface via-midnight-surface/60 to-transparent transition-all duration-500 group-hover:via-midnight-surface/80">
+<h3 class="font-headline-md text-platinum mb-2 transition-colors duration-300 group-hover:text-accent-gold">Certified Stones</h3>
+<p class="font-body-md text-platinum/50 text-sm mb-6 line-clamp-2">0.30 to 10.00 carats. IF to SI2 clarity. Certified by GIA/IGI Experts.</p>
+<a class="text-accent-gold font-label-caps text-label-caps flex items-center hover:gap-3 transition-all" href="#">
+                                VIEW DETAILS <span class="material-symbols-outlined ml-1 text-sm group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" data-icon="north_east">north_east</span>
+</a>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="bg-primary-container group relative overflow-hidden reveal glass-card border-none">
+<div class="aspect-square overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-1000 opacity-60" data-alt="A curated collection of different diamond shapes—emerald, pear, oval, and marquise—arranged artistically on a glass surface with soft bottom-lighting. The scene is elegant and shows the variety of the assortment services. The overall mood is sophisticated and emphasizes the customized nature of the offerings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDreMWiy2xBAd9V-R1Jl2xupRJSe2bBfiq_nHBn419_78yGXybA3bAO5sKkazEILwHlxW5LMsOAuereie98sNw6jIIzvg3q8PX8e7ZA5Uz4mnD-fCjzkobL6ytLWIAmZ-y8i4fPeBi_pAJTooV3InBqxu9V2L0pmVZ-NCSjf-Kz-kCMF-MH3zD_um8J89CUXZi84QOIel0JmgLtnw5NtXAeqqhg8MEGp56ZGJe1LVuHpQWvSnpoklaMrDNhG2kMitJd0dsa4jmvLnNd"/>
+</div>
+<div class="p-8 absolute inset-0 flex flex-col justify-end bg-gradient-to-t from-midnight-surface via-midnight-surface/60 to-transparent transition-all duration-500 group-hover:via-midnight-surface/80">
+<h3 class="font-headline-md text-platinum mb-2 transition-colors duration-300 group-hover:text-accent-gold">Assortments</h3>
+<p class="font-body-md text-platinum/50 text-sm mb-6 line-clamp-2">Customized sorting services and color-specific programs for tailored needs.</p>
+<a class="text-accent-gold font-label-caps text-label-caps flex items-center hover:gap-3 transition-all" href="#">
+                                VIEW DETAILS <span class="material-symbols-outlined ml-1 text-sm group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" data-icon="north_east">north_east</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Blog Section (Editorial Style) -->
+<section class="py-section-padding bg-background">
+<div class="max-w-container-max-width mx-auto px-margin-desktop">
+<div class="text-center mb-20 reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-diamond-white mb-6">Latest from the House</h2>
+<div class="w-24 h-[1px] bg-accent-gold mx-auto transition-all duration-1000 origin-center"></div>
+</div>
+<div class="space-y-12 reveal">
+<!-- Article 1 -->
+<article class="flex flex-col md:flex-row gap-10 items-center border-b border-platinum/10 pb-12 group cursor-pointer">
+<div class="w-full md:w-1/3 aspect-video overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A stylish flat lay of a diamond loupe, a professional gemology certificate, and a single diamond on a dark, textured desktop. The lighting is moody and editorial, suggesting a scholarly yet luxurious approach to diamond education. The aesthetic is modern, minimalist, and high-end." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvFlBrnyEsobe-zZYl5WuMcqIDNsKSsAr2wga7h8OGqRcDb2j_SQbfwb1uENwHH0EkTtGBU7XSmjk9lKP_Wam7TxgLQwux0a6Qku_1iR2r4yQkHB7N_R7iYsESWEaDkWxh4xveYgFL9GA9lVpXhhFXavZB16V-MLUIDMgh-UvzUoGzQg7Jb_lcjBfEOz-PR1Slr5iR_LTbyITnd47RosxtsoE0WrneTj2T9AUDj0qXRa-CoTPGhFicyAuv9ttrOyJjCGWZrA-dGVeP"/>
+</div>
+<div class="w-full md:w-2/3">
+<span class="font-label-caps text-[10px] text-accent-gold mb-4 block">CRAFTSMANSHIP • 2025</span>
+<h3 class="font-headline-md text-platinum mb-4 group-hover:text-accent-gold transition-colors duration-300">The Art of the Triple Excellent Cut: Why Symmetry Matters</h3>
+<p class="font-body-md text-platinum/60 mb-6 max-w-2xl group-hover:text-platinum transition-colors duration-300">Understanding the technical brilliance behind our most sought-after certified diamonds and the precision required to achieve the highest GIA grades.</p>
+<a class="font-label-caps text-label-caps text-platinum relative inline-block group-hover:text-accent-gold transition-all" href="#">
+    Read Article
+    <span class="absolute bottom-0 left-0 w-0 h-px bg-accent-gold transition-all group-hover:w-full"></span>
+</a>
+</div>
+</article>
+<!-- Article 2 -->
+<article class="flex flex-col md:flex-row gap-10 items-center border-b border-platinum/10 pb-12 group cursor-pointer">
+<div class="w-full md:w-1/3 aspect-video overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A high-tech digital workspace showing 3D diamond mapping software with a glowing diamond model on screen. The room is dimly lit, reflecting a modern, tech-forward gemology lab. The focus is on the integration of technology in modern diamond manufacturing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_o-XvZuj-mPl16ccqjyJBiFDhleRFJQSz6ZUdF-ww2fnmz3Q-PabQJpoe55lYjNppabB2rFU7YylitOcIXo3RdNPWu4GYwk04Xzhqnq1f459S1W_WsVygFdNKh646V3WSRIwoxkQfpkOtx2r8Kqlp_FIW429OK2fjXO1royq7G06Fh9UsyWfzCdNWSssh0dZHxnM3cck2ZqBxryrQNCygmdfurjubstnfPwVnPYP9EywxRabubp0C1_Iu986Xnpc0CeK_AqTleqXv"/>
+</div>
+<div class="w-full md:w-2/3">
+<span class="font-label-caps text-[10px] text-accent-gold mb-4 block">TECHNOLOGY • 2025</span>
+<h3 class="font-headline-md text-platinum mb-4 group-hover:text-accent-gold transition-colors duration-300">Precision Gemology: How Advanced Tech Shapes the Future</h3>
+<p class="font-body-md text-platinum/60 mb-6 max-w-2xl group-hover:text-platinum transition-colors duration-300">A deep dive into our manufacturing units in Surat and how we utilize laser-mapping to maximize fire and minimize inclusions.</p>
+<a class="font-label-caps text-label-caps text-platinum relative inline-block group-hover:text-accent-gold transition-all" href="#">
+    Read Article
+    <span class="absolute bottom-0 left-0 w-0 h-px bg-accent-gold transition-all group-hover:w-full"></span>
+</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Support Section (Form) -->
+<section class="py-section-padding bg-midnight-surface relative overflow-hidden" id="contact">
+<!-- Decorative Element -->
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-accent-gold/5 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2"></div>
+<div class="max-w-container-max-width mx-auto px-margin-desktop relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div class="reveal">
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-diamond-white mb-8">Need Help? <br/><span class="text-accent-gold">Open a Ticket</span></h2>
+<p class="font-body-lg text-platinum/70 mb-12">Our dedicated support team and master gemologists are available to assist with your inquiries. Expect a response within 24 business hours.</p>
+<div class="space-y-8">
+<div class="flex items-center gap-6 group">
+<div class="w-12 h-12 flex items-center justify-center border border-platinum/10 text-accent-gold group-hover:bg-accent-gold group-hover:text-midnight-surface transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<span class="font-body-md text-platinum group-hover:text-accent-gold transition-colors">support@nayanibrothers.com</span>
+</div>
+<div class="flex items-center gap-6 group">
+<div class="w-12 h-12 flex items-center justify-center border border-platinum/10 text-accent-gold group-hover:bg-accent-gold group-hover:text-midnight-surface transition-all duration-300">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<span class="font-body-md text-platinum group-hover:text-accent-gold transition-colors">Mumbai | Surat | Hong Kong</span>
+</div>
+</div>
+</div>
+<div class="glass-card p-12 reveal">
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-platinum/40">YOUR NAME</label>
+<input class="w-full bg-transparent border-0 border-b border-platinum/20 focus:ring-0 focus:border-accent-gold text-platinum p-0 pb-2 transition-all" placeholder="Enter name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-platinum/40">COMPANY</label>
+<input class="w-full bg-transparent border-0 border-b border-platinum/20 focus:ring-0 focus:border-accent-gold text-platinum p-0 pb-2 transition-all" placeholder="Company name" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-platinum/40">EMAIL ADDRESS</label>
+<input class="w-full bg-transparent border-0 border-b border-platinum/20 focus:ring-0 focus:border-accent-gold text-platinum p-0 pb-2 transition-all" placeholder="email@example.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-platinum/40">PHONE</label>
+<input class="w-full bg-transparent border-0 border-b border-platinum/20 focus:ring-0 focus:border-accent-gold text-platinum p-0 pb-2 transition-all" placeholder="+1 (000) 000-0000" type="tel"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-label-caps text-platinum/40">YOUR MESSAGE</label>
+<textarea class="w-full bg-transparent border-0 border-b border-platinum/20 focus:ring-0 focus:border-accent-gold text-platinum p-0 pb-2 transition-all resize-none" placeholder="Describe your inquiry..." rows="3"></textarea>
+</div>
+<button class="w-full bg-accent-gold text-midnight-surface py-5 font-label-caps text-label-caps hover:bg-secondary-fixed-dim transition-all shimmer-effect active:scale-95" type="submit">SUBMIT INQUIRY</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-midnight-surface border-t border-platinum/5 pt-section-padding pb-12">
+<div class="max-w-container-max-width mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter mb-20">
+<div class="col-span-1 md:col-span-1">
+<img alt="Nayani Brothers Logo" class="h-8 w-auto mb-8" src="https://lh3.googleusercontent.com/aida/AP1WRLsxYSUSWPuu4XXmaeWqk4s3F4yswJfxiN3O0nVQ3xrUSxvpAqoa6aBKWHgN1F8MZqNoCc0JV4-fyLchbjhIWuBTSIt9zZmxrfQLMMzcQJDmbGjJdYT3eBQ5R-rXJK3Ga6AvTJzTvM6ZsQ9qK6HA4B_HzIwaTAPfN7WpO4t_tPHc_iyMKCXxeFIEyMAQicxj3wD3ACcdsOaYF5hSKkhy9AswBcPAZ9q5ZisLnDhBK7d4TNMLIfVUmiPsy8dP"/>
+<p class="font-body-md text-on-surface-variant text-sm leading-relaxed mb-8">
+                    Since 1990, Nayani Brothers has defined ethical luxury and precision in the global diamond industry.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 flex items-center justify-center border border-platinum/10 text-platinum hover:border-accent-gold hover:text-accent-gold transition-all duration-300 hover:-translate-y-1" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="share">share</span>
+</a>
+<a class="w-10 h-10 flex items-center justify-center border border-platinum/10 text-platinum hover:border-accent-gold hover:text-accent-gold transition-all duration-300 hover:-translate-y-1" href="#">
+<span class="material-symbols-outlined text-lg" data-icon="language">language</span>
+</a>
+</div>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-caps text-label-caps text-accent-gold mb-8">USEFUL LINKS</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-on-surface-variant hover:text-platinum transition-all hover:translate-x-1 inline-block" href="#">About Us</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-platinum transition-all hover:translate-x-1 inline-block" href="#">Our Vision</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-platinum transition-all hover:translate-x-1 inline-block" href="#">Diamond Blog</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-platinum transition-all hover:translate-x-1 inline-block" href="#">Global Presence</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-caps text-label-caps text-accent-gold mb-8">SUPPORT &amp; HELP</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-on-surface-variant hover:text-platinum transition-all hover:translate-x-1 inline-block" href="#">Open Support Ticket</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-platinum transition-all hover:translate-x-1 inline-block" href="#">Privacy Policy</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-platinum transition-all hover:translate-x-1 inline-block" href="#">Terms of Service</a></li>
+<li><a class="font-body-md text-on-surface-variant hover:text-platinum transition-all hover:translate-x-1 inline-block" href="#">Refund Policy</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<h4 class="font-label-caps text-label-caps text-accent-gold mb-8">GLOBAL OFFICES</h4>
+<p class="font-body-md text-on-surface-variant text-sm mb-4">
+                    Mumbai: Bharat Diamond Bourse, BKC<br/>
+                    Surat: Mini Bazar, Varachha Road<br/>
+                    Hong Kong: Tsim Sha Tsui
+                </p>
+<p class="font-body-md text-on-surface-variant text-sm">
+                    T: +91 22 2675 4400<br/>
+                    E: trade@nayanibrothers.com
+                </p>
+</div>
+</div>
+<div class="max-w-container-max-width mx-auto px-margin-desktop pt-8 border-t border-platinum/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label-caps text-[10px] text-on-surface-variant/40 tracking-widest">
+                © 2024 NAYANI BROTHERS. ALL RIGHTS RESERVED. ETHICAL SOURCING GUARANTEED.
+            </p>
+<div class="flex gap-8">
+<span class="font-label-caps text-[10px] text-on-surface-variant/40">GIA CERTIFIED</span>
+<span class="font-label-caps text-[10px] text-on-surface-variant/40">IGI CERTIFIED</span>
+</div>
+</div>
+</footer>
+<script>
+        // Entrance animations via IntersectionObserver
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    // Stop observing once animated for performance
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach((el, index) => {
+            // Apply a slight staggering effect to elements within same view
+            el.style.transitionDelay = `${(index % 3) * 0.15}s`;
+            observer.observe(el);
+        });
+
+        // Smooth scroll for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Header effects on scroll
+        const header = document.getElementById('main-header');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.scrollY;
+            
+            if (currentScroll > 50) {
+                header.classList.add('bg-background/95', 'shadow-xl', 'py-1');
+                header.classList.remove('h-20');
+                header.querySelector('div').classList.replace('h-20', 'h-16');
+            } else {
+                header.classList.remove('bg-background/95', 'shadow-xl', 'py-1');
+                header.querySelector('div').classList.replace('h-16', 'h-20');
+            }
+            
+            // Hide header on scroll down, show on scroll up (optional refined behavior)
+            if (currentScroll > lastScroll && currentScroll > 200) {
+                header.style.transform = 'translateY(-100%)';
+            } else {
+                header.style.transform = 'translateY(0)';
+            }
+            lastScroll = currentScroll;
+        });
+
+        // Interactive glint on mouse move for hero section (desktop only)
+        const hero = document.querySelector('.hero-gradient');
+        const glints = document.querySelectorAll('.diamond-glint');
+        
+        if (window.matchMedia("(min-width: 1024px)").matches) {
+            hero.addEventListener('mousemove', (e) => {
+                const { clientX, clientY } = e;
+                const moveX = (clientX / window.innerWidth - 0.5) * 40;
+                const moveY = (clientY / window.innerHeight - 0.5) * 40;
+                
+                glints.forEach((glint, idx) => {
+                    const factor = idx === 0 ? 1 : -0.5;
+                    glint.style.transform = `translate(${moveX * factor}px, ${moveY * factor}px)`;
+                });
+            });
+        }
+    </script>
+</body></html>

@@ -1,0 +1,74 @@
+
+> nayani-brothers@0.1.0 dev
+> next dev -p 5000
+
+[1G[0K[1m[38;2;173;127;168m▲ Next.js 16.2.7[39m[22m (Turbopack)
+- Local:         http://localhost:5000
+- Network:       http://172.24.0.2:5000
+[32m[1m✓[22m[39m Ready in 352ms
+[33m[1m⚠[22m[39m Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/runner/workspace/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/runner/workspace/nayani-brothers/package-lock.json
+
+
+[37m[1m○[22m[39m Compiling / ...
+ GET / [32m200[39m in 3.9s[2m (next.js: 3.6s, application-code: 260ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+ GET / [32m200[39m in 67ms[2m (next.js: 6ms, application-code: 61ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+[33m[1m⚠[22m[39m Found a change in next.config.ts. Restarting the server to apply the changes...
+[1m[38;2;173;127;168m▲ Next.js 16.2.7[39m[22m (Turbopack)
+- Local:         http://localhost:5000
+- Network:       http://172.24.0.2:5000
+[32m[1m✓[22m[39m Ready in 255ms
+[33m[1m⚠[22m[39m Invalid next.config.ts options detected: 
+[33m[1m⚠[22m[39m     Unrecognized key(s) in object: 'turbo' at "experimental"
+[33m[1m⚠[22m[39m See more info here: https://nextjs.org/docs/messages/invalid-next-config
+[33m[1m⚠[22m[39m Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/runner/workspace/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/runner/workspace/nayani-brothers/package-lock.json
+
+- Experiments (use with caution):
+  ? [9mturbo[29m (invalid experimental key)
+
+ GET / [32m200[39m in 576ms[2m (next.js: 216ms, application-code: 360ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+ GET / [32m200[39m in 54ms[2m (next.js: 7ms, application-code: 46ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+ GET / [32m200[39m in 55ms[2m (next.js: 8ms, application-code: 47ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+ GET / [32m200[39m in 60ms[2m (next.js: 5ms, application-code: 55ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+ GET / [32m200[39m in 78ms[2m (next.js: 7ms, application-code: 71ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+ GET / [32m200[39m in 78ms[2m (next.js: 13ms, application-code: 65ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+[33m[1m⚠[22m[39m Found a change in next.config.ts. Restarting the server to apply the changes...
+[1m[38;2;173;127;168m▲ Next.js 16.2.7[39m[22m (Turbopack)
+- Local:         http://localhost:5000
+- Network:       http://172.24.0.2:5000
+[32m[1m✓[22m[39m Ready in 853ms
+[33m[1m⚠[22m[39m Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /home/runner/workspace/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /home/runner/workspace/nayani-brothers/package-lock.json
+
+
+ GET / [32m200[39m in 925ms[2m (next.js: 636ms, application-code: 290ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+ GET / [32m200[39m in 406ms[2m (next.js: 140ms, application-code: 266ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+ GET / [32m200[39m in 57ms[2m (next.js: 6ms, application-code: 51ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+ GET / [32m200[39m in 56ms[2m (next.js: 5ms, application-code: 51ms)[22m
+[36m[browser][39m [33mImage with src "/nayani-logo.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.[39m
+[?25h
+[1G[0K⠙[1G[0K
